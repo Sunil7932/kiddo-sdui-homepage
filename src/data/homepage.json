@@ -1,0 +1,1051 @@
+{
+  "version": "1.0.0",
+  "theme": {
+    "primary": "#FF6B8A",
+    "secondary": "#4ECDC4",
+    "background": "#FFFFFF",
+    "surface": "#F8F9FA",
+    "text": "#1A1A2E",
+    "textSecondary": "#6B7280",
+    "accent": "#FFD93D",
+    "border": "#E5E7EB"
+  },
+  "blocks": [
+    {
+      "id": "hero-1",
+      "type": "BANNER_HERO",
+      "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=800&h=400&fit=crop",
+      "title": "Mega Baby Sale",
+      "subtitle": "Up to 60% off on all essentials",
+      "aspectRatio": 1.8,
+      "action": { "type": "DEEP_LINK", "payload": { "url": "/sale/mega-baby" } }
+    },
+    {
+      "id": "collection-1",
+      "type": "DYNAMIC_COLLECTION",
+      "title": "Summer Essentials",
+      "subtitle": "Beat the heat with cool picks",
+      "themeTag": "summer",
+      "items": [
+        {
+          "id": "prod-101",
+          "name": "Cotton Romper Set",
+          "price": 499,
+          "originalPrice": 899,
+          "image": "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=300&h=300&fit=crop",
+          "discount": "44% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-101", "name": "Cotton Romper Set", "price": 499 } }
+        },
+        {
+          "id": "prod-102",
+          "name": "Baby Sunscreen SPF50",
+          "price": 349,
+          "originalPrice": 499,
+          "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=300&h=300&fit=crop",
+          "discount": "30% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-102", "name": "Baby Sunscreen SPF50", "price": 349 } }
+        },
+        {
+          "id": "prod-103",
+          "name": "Cooling Gel Mat",
+          "price": 799,
+          "originalPrice": 1299,
+          "image": "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=300&h=300&fit=crop",
+          "discount": "38% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-103", "name": "Cooling Gel Mat", "price": 799 } }
+        },
+        {
+          "id": "prod-104",
+          "name": "Swimming Diapers (Pack of 6)",
+          "price": 299,
+          "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-104", "name": "Swimming Diapers", "price": 299 } }
+        },
+        {
+          "id": "prod-105",
+          "name": "UV Protection Hat",
+          "price": 249,
+          "originalPrice": 399,
+          "image": "https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?w=300&h=300&fit=crop",
+          "discount": "37% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-105", "name": "UV Protection Hat", "price": 249 } }
+        },
+        {
+          "id": "prod-106",
+          "name": "Fruit Popsicle Molds",
+          "price": 199,
+          "image": "https://images.unsplash.com/photo-1505394033641-40c6ad1178d7?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-106", "name": "Fruit Popsicle Molds", "price": 199 } }
+        },
+        {
+          "id": "prod-107",
+          "name": "Kids Water Bottle",
+          "price": 349,
+          "originalPrice": 499,
+          "image": "https://images.unsplash.com/photo-1523362628745-0c100150b504?w=300&h=300&fit=crop",
+          "discount": "30% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-107", "name": "Kids Water Bottle", "price": 349 } }
+        },
+        {
+          "id": "prod-108",
+          "name": "Cooling Towel",
+          "price": 179,
+          "image": "https://images.unsplash.com/photo-1607006344380-b6775a0824a7?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-108", "name": "Cooling Towel", "price": 179 } }
+        }
+      ]
+    },
+    {
+      "id": "grid-1",
+      "type": "PRODUCT_GRID_2X2",
+      "title": "Top Picks for You",
+      "products": [
+        {
+          "id": "prod-201",
+          "name": "Organic Baby Food",
+          "price": 159,
+          "originalPrice": 249,
+          "image": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?w=300&h=300&fit=crop",
+          "discount": "36% OFF",
+          "badge": "Bestseller",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-201", "name": "Organic Baby Food", "price": 159 } }
+        },
+        {
+          "id": "prod-202",
+          "name": "Bamboo Sippy Cup",
+          "price": 399,
+          "originalPrice": 599,
+          "image": "https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?w=300&h=300&fit=crop",
+          "discount": "33% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-202", "name": "Bamboo Sippy Cup", "price": 399 } }
+        },
+        {
+          "id": "prod-203",
+          "name": "Diaper Rash Cream",
+          "price": 199,
+          "image": "https://images.unsplash.com/photo-1612817288484-6f916006741a?w=300&h=300&fit=crop",
+          "discount": "20% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-203", "name": "Diaper Rash Cream", "price": 199 } }
+        },
+        {
+          "id": "prod-204",
+          "name": "Teething Toy Set",
+          "price": 349,
+          "originalPrice": 499,
+          "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=300&h=300&fit=crop",
+          "discount": "30% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-204", "name": "Teething Toy Set", "price": 349 } }
+        }
+      ]
+    },
+    {
+      "id": "hero-2",
+      "type": "BANNER_HERO",
+      "image": "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=800&h=400&fit=crop",
+      "title": "New Arrivals",
+      "subtitle": "Fresh drops every week",
+      "aspectRatio": 2.0,
+      "action": { "type": "DEEP_LINK", "payload": { "url": "/new-arrivals" } }
+    },
+    {
+      "id": "collection-2",
+      "type": "DYNAMIC_COLLECTION",
+      "title": "Snacks Under ₹99",
+      "subtitle": "Healthy & tasty bites",
+      "themeTag": "snacks",
+      "items": [
+        {
+          "id": "prod-301",
+          "name": "Rice Puffs",
+          "price": 59,
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-301", "name": "Rice Puffs", "price": 59 } }
+        },
+        {
+          "id": "prod-302",
+          "name": "Millet Cookies",
+          "price": 79,
+          "originalPrice": 120,
+          "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=300&h=300&fit=crop",
+          "discount": "34% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-302", "name": "Millet Cookies", "price": 79 } }
+        },
+        {
+          "id": "prod-303",
+          "name": "Fruit Bars (Pack of 5)",
+          "price": 89,
+          "image": "https://images.unsplash.com/photo-1587132137056-bfbf0166836e?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-303", "name": "Fruit Bars", "price": 89 } }
+        },
+        {
+          "id": "prod-304",
+          "name": "Ragi Biscuits",
+          "price": 49,
+          "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-304", "name": "Ragi Biscuits", "price": 49 } }
+        },
+        {
+          "id": "prod-305",
+          "name": "Banana Chips",
+          "price": 69,
+          "image": "https://images.unsplash.com/photo-1621939514649-280e2ee25f60?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-305", "name": "Banana Chips", "price": 69 } }
+        },
+        {
+          "id": "prod-306",
+          "name": "Dry Fruit Laddoo",
+          "price": 99,
+          "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-306", "name": "Dry Fruit Laddoo", "price": 99 } }
+        },
+        {
+          "id": "prod-307",
+          "name": "Oats Crackers",
+          "price": 59,
+          "image": "https://images.unsplash.com/photo-1610725664285-7c57e6eeac3f?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-307", "name": "Oats Crackers", "price": 59 } }
+        },
+        {
+          "id": "prod-308",
+          "name": "Mixed Nuts Trail Pack",
+          "price": 89,
+          "image": "https://images.unsplash.com/photo-1536816579748-4ecb3f03d72a?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-308", "name": "Mixed Nuts Trail Pack", "price": 89 } }
+        }
+      ]
+    },
+    {
+      "id": "grid-2",
+      "type": "PRODUCT_GRID_2X2",
+      "title": "Diaper Deals",
+      "products": [
+        {
+          "id": "prod-401",
+          "name": "Premium Diapers (L)",
+          "price": 599,
+          "originalPrice": 899,
+          "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?w=300&h=300&fit=crop",
+          "discount": "33% OFF",
+          "badge": "Most Popular",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-401", "name": "Premium Diapers (L)", "price": 599 } }
+        },
+        {
+          "id": "prod-402",
+          "name": "Night Diapers (M)",
+          "price": 449,
+          "originalPrice": 699,
+          "image": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=300&h=300&fit=crop",
+          "discount": "36% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-402", "name": "Night Diapers (M)", "price": 449 } }
+        },
+        {
+          "id": "prod-403",
+          "name": "Eco Cloth Diapers",
+          "price": 799,
+          "image": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=300&h=300&fit=crop",
+          "badge": "Eco-Friendly",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-403", "name": "Eco Cloth Diapers", "price": 799 } }
+        },
+        {
+          "id": "prod-404",
+          "name": "Baby Wipes (80 ct)",
+          "price": 149,
+          "originalPrice": 199,
+          "image": "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?w=300&h=300&fit=crop",
+          "discount": "25% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-404", "name": "Baby Wipes (80 ct)", "price": 149 } }
+        }
+      ]
+    },
+    {
+      "id": "hero-3",
+      "type": "BANNER_HERO",
+      "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800&h=400&fit=crop",
+      "title": "Monsoon Ready",
+      "subtitle": "Raincoats, boots & more",
+      "aspectRatio": 1.8,
+      "action": { "type": "DEEP_LINK", "payload": { "url": "/collection/monsoon" } }
+    },
+    {
+      "id": "unknown-1",
+      "type": "NEW_COMPONENT_V2",
+      "data": { "experimental": true },
+      "title": "This should be silently dropped"
+    },
+    {
+      "id": "collection-3",
+      "type": "DYNAMIC_COLLECTION",
+      "title": "Bath Time Fun",
+      "subtitle": "Gentle & safe bath products",
+      "themeTag": "bath",
+      "items": [
+        {
+          "id": "prod-501",
+          "name": "Baby Shampoo (Tear-Free)",
+          "price": 249,
+          "originalPrice": 349,
+          "image": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=300&h=300&fit=crop",
+          "discount": "29% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-501", "name": "Baby Shampoo", "price": 249 } }
+        },
+        {
+          "id": "prod-502",
+          "name": "Rubber Duck Set",
+          "price": 199,
+          "image": "https://images.unsplash.com/photo-1581783898377-1c85bf937427?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-502", "name": "Rubber Duck Set", "price": 199 } }
+        },
+        {
+          "id": "prod-503",
+          "name": "Hooded Baby Towel",
+          "price": 449,
+          "originalPrice": 699,
+          "image": "https://images.unsplash.com/photo-1522771930-78848d9293e8?w=300&h=300&fit=crop",
+          "discount": "36% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-503", "name": "Hooded Baby Towel", "price": 449 } }
+        },
+        {
+          "id": "prod-504",
+          "name": "Bath Thermometer",
+          "price": 299,
+          "image": "https://images.unsplash.com/photo-1612817288484-6f916006741a?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-504", "name": "Bath Thermometer", "price": 299 } }
+        },
+        {
+          "id": "prod-505",
+          "name": "Baby Body Wash",
+          "price": 329,
+          "originalPrice": 449,
+          "image": "https://images.unsplash.com/photo-1600428877878-1a0fd85beda8?w=300&h=300&fit=crop",
+          "discount": "27% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-505", "name": "Baby Body Wash", "price": 329 } }
+        },
+        {
+          "id": "prod-506",
+          "name": "Bath Seat Baby",
+          "price": 599,
+          "originalPrice": 899,
+          "image": "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?w=300&h=300&fit=crop",
+          "discount": "33% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-506", "name": "Bath Seat Baby", "price": 599 } }
+        }
+      ]
+    },
+    {
+      "id": "grid-3",
+      "type": "PRODUCT_GRID_2X2",
+      "title": "Feeding Essentials",
+      "products": [
+        {
+          "id": "prod-601",
+          "name": "Silicone Bib Set",
+          "price": 299,
+          "originalPrice": 499,
+          "image": "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=300&h=300&fit=crop",
+          "discount": "40% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-601", "name": "Silicone Bib Set", "price": 299 } }
+        },
+        {
+          "id": "prod-602",
+          "name": "Stainless Steel Bottle",
+          "price": 549,
+          "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=300&h=300&fit=crop",
+          "badge": "BPA Free",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-602", "name": "Stainless Steel Bottle", "price": 549 } }
+        },
+        {
+          "id": "prod-603",
+          "name": "Suction Bowl Set",
+          "price": 399,
+          "originalPrice": 599,
+          "image": "https://images.unsplash.com/photo-1586105449897-20b5efeb3233?w=300&h=300&fit=crop",
+          "discount": "33% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-603", "name": "Suction Bowl Set", "price": 399 } }
+        },
+        {
+          "id": "prod-604",
+          "name": "Food Processor Mini",
+          "price": 1299,
+          "originalPrice": 1999,
+          "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=300&h=300&fit=crop",
+          "discount": "35% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-604", "name": "Food Processor Mini", "price": 1299 } }
+        }
+      ]
+    },
+    {
+      "id": "hero-4",
+      "type": "BANNER_HERO",
+      "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=800&h=400&fit=crop",
+      "title": "Flat 50% Off",
+      "subtitle": "On premium baby clothing",
+      "aspectRatio": 1.8,
+      "action": { "type": "DEEP_LINK", "payload": { "url": "/sale/clothing-50" } }
+    },
+    {
+      "id": "collection-4",
+      "type": "DYNAMIC_COLLECTION",
+      "title": "Toy Box Favorites",
+      "subtitle": "Age-appropriate learning toys",
+      "themeTag": "toys",
+      "items": [
+        {
+          "id": "prod-701",
+          "name": "Stacking Rings",
+          "price": 249,
+          "image": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-701", "name": "Stacking Rings", "price": 249 } }
+        },
+        {
+          "id": "prod-702",
+          "name": "Soft Building Blocks",
+          "price": 399,
+          "originalPrice": 599,
+          "image": "https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?w=300&h=300&fit=crop",
+          "discount": "33% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-702", "name": "Soft Building Blocks", "price": 399 } }
+        },
+        {
+          "id": "prod-703",
+          "name": "Musical Rattle",
+          "price": 179,
+          "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-703", "name": "Musical Rattle", "price": 179 } }
+        },
+        {
+          "id": "prod-704",
+          "name": "Activity Gym Mat",
+          "price": 1499,
+          "originalPrice": 2499,
+          "image": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=300&h=300&fit=crop",
+          "discount": "40% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-704", "name": "Activity Gym Mat", "price": 1499 } }
+        },
+        {
+          "id": "prod-705",
+          "name": "Wooden Puzzle Set",
+          "price": 349,
+          "image": "https://images.unsplash.com/photo-1607453998774-d533f65dac99?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-705", "name": "Wooden Puzzle Set", "price": 349 } }
+        },
+        {
+          "id": "prod-706",
+          "name": "Shape Sorter Cube",
+          "price": 299,
+          "originalPrice": 449,
+          "image": "https://images.unsplash.com/photo-1492725764893-90b379c2b6e7?w=300&h=300&fit=crop",
+          "discount": "33% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-706", "name": "Shape Sorter Cube", "price": 299 } }
+        }
+      ]
+    },
+    {
+      "id": "grid-4",
+      "type": "PRODUCT_GRID_2X2",
+      "title": "Sleep Solutions",
+      "products": [
+        {
+          "id": "prod-801",
+          "name": "Swaddle Blanket",
+          "price": 499,
+          "originalPrice": 799,
+          "image": "https://images.unsplash.com/photo-1522771930-78848d9293e8?w=300&h=300&fit=crop",
+          "discount": "38% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-801", "name": "Swaddle Blanket", "price": 499 } }
+        },
+        {
+          "id": "prod-802",
+          "name": "White Noise Machine",
+          "price": 899,
+          "image": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=300&h=300&fit=crop",
+          "badge": "Top Rated",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-802", "name": "White Noise Machine", "price": 899 } }
+        },
+        {
+          "id": "prod-803",
+          "name": "Crib Mattress Protector",
+          "price": 649,
+          "originalPrice": 999,
+          "image": "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=300&h=300&fit=crop",
+          "discount": "35% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-803", "name": "Crib Mattress Protector", "price": 649 } }
+        },
+        {
+          "id": "prod-804",
+          "name": "Night Light Projector",
+          "price": 599,
+          "originalPrice": 899,
+          "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=300&h=300&fit=crop",
+          "discount": "33% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-804", "name": "Night Light Projector", "price": 599 } }
+        }
+      ]
+    },
+    {
+      "id": "hero-5",
+      "type": "BANNER_HERO",
+      "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800&h=400&fit=crop",
+      "title": "Free Delivery Today",
+      "subtitle": "On orders above ₹299",
+      "aspectRatio": 2.2,
+      "action": { "type": "DEEP_LINK", "payload": { "url": "/free-delivery" } }
+    },
+    {
+      "id": "collection-5",
+      "type": "DYNAMIC_COLLECTION",
+      "title": "Organic & Natural",
+      "subtitle": "Chemical-free care for your little one",
+      "themeTag": "organic",
+      "items": [
+        {
+          "id": "prod-901",
+          "name": "Organic Cotton Onesie",
+          "price": 599,
+          "originalPrice": 899,
+          "image": "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=300&h=300&fit=crop",
+          "discount": "33% OFF",
+          "badge": "100% Organic",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-901", "name": "Organic Cotton Onesie", "price": 599 } }
+        },
+        {
+          "id": "prod-902",
+          "name": "Natural Baby Oil",
+          "price": 299,
+          "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-902", "name": "Natural Baby Oil", "price": 299 } }
+        },
+        {
+          "id": "prod-903",
+          "name": "Herbal Baby Powder",
+          "price": 179,
+          "image": "https://images.unsplash.com/photo-1600428877878-1a0fd85beda8?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-903", "name": "Herbal Baby Powder", "price": 179 } }
+        },
+        {
+          "id": "prod-904",
+          "name": "Coconut Baby Lotion",
+          "price": 249,
+          "originalPrice": 399,
+          "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=300&h=300&fit=crop",
+          "discount": "38% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-904", "name": "Coconut Baby Lotion", "price": 249 } }
+        },
+        {
+          "id": "prod-905",
+          "name": "Bamboo Fiber Towel",
+          "price": 449,
+          "image": "https://images.unsplash.com/photo-1607006344380-b6775a0824a7?w=300&h=300&fit=crop",
+          "badge": "Eco Friendly",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-905", "name": "Bamboo Fiber Towel", "price": 449 } }
+        },
+        {
+          "id": "prod-906",
+          "name": "Aloe Vera Baby Gel",
+          "price": 199,
+          "originalPrice": 299,
+          "image": "https://images.unsplash.com/photo-1612817288484-6f916006741a?w=300&h=300&fit=crop",
+          "discount": "33% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-906", "name": "Aloe Vera Baby Gel", "price": 199 } }
+        }
+      ]
+    },
+    {
+      "id": "grid-5",
+      "type": "PRODUCT_GRID_2X2",
+      "title": "Travel Must-Haves",
+      "products": [
+        {
+          "id": "prod-1001",
+          "name": "Compact Stroller",
+          "price": 4999,
+          "originalPrice": 7999,
+          "image": "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=300&h=300&fit=crop",
+          "discount": "38% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1001", "name": "Compact Stroller", "price": 4999 } }
+        },
+        {
+          "id": "prod-1002",
+          "name": "Diaper Bag Backpack",
+          "price": 1299,
+          "originalPrice": 1999,
+          "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300&h=300&fit=crop",
+          "discount": "35% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1002", "name": "Diaper Bag Backpack", "price": 1299 } }
+        },
+        {
+          "id": "prod-1003",
+          "name": "Car Seat Portable",
+          "price": 3499,
+          "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=300&h=300&fit=crop",
+          "badge": "Safety Certified",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1003", "name": "Car Seat Portable", "price": 3499 } }
+        },
+        {
+          "id": "prod-1004",
+          "name": "Travel Bottle Warmer",
+          "price": 799,
+          "originalPrice": 1199,
+          "image": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?w=300&h=300&fit=crop",
+          "discount": "33% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1004", "name": "Travel Bottle Warmer", "price": 799 } }
+        }
+      ]
+    },
+    {
+      "id": "collection-6",
+      "type": "DYNAMIC_COLLECTION",
+      "title": "Under ₹199",
+      "subtitle": "Budget-friendly picks",
+      "themeTag": "budget",
+      "items": [
+        {
+          "id": "prod-1101",
+          "name": "Baby Socks (3 pairs)",
+          "price": 99,
+          "image": "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1101", "name": "Baby Socks", "price": 99 } }
+        },
+        {
+          "id": "prod-1102",
+          "name": "Pacifier Set",
+          "price": 149,
+          "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1102", "name": "Pacifier Set", "price": 149 } }
+        },
+        {
+          "id": "prod-1103",
+          "name": "Nail Clipper Baby",
+          "price": 79,
+          "image": "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1103", "name": "Nail Clipper Baby", "price": 79 } }
+        },
+        {
+          "id": "prod-1104",
+          "name": "Burp Cloth (2 pack)",
+          "price": 129,
+          "image": "https://images.unsplash.com/photo-1607006344380-b6775a0824a7?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1104", "name": "Burp Cloth", "price": 129 } }
+        },
+        {
+          "id": "prod-1105",
+          "name": "Finger Toothbrush",
+          "price": 99,
+          "image": "https://images.unsplash.com/photo-1612817288484-6f916006741a?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1105", "name": "Finger Toothbrush", "price": 99 } }
+        },
+        {
+          "id": "prod-1106",
+          "name": "Baby Hair Brush",
+          "price": 129,
+          "image": "https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1106", "name": "Baby Hair Brush", "price": 129 } }
+        }
+      ]
+    },
+    {
+      "id": "hero-6",
+      "type": "BANNER_HERO",
+      "image": "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=800&h=400&fit=crop",
+      "title": "Subscribe & Save 20%",
+      "subtitle": "Auto-delivery for diapers & wipes",
+      "aspectRatio": 1.6,
+      "action": { "type": "DEEP_LINK", "payload": { "url": "/subscribe" } }
+    },
+    {
+      "id": "collection-7",
+      "type": "DYNAMIC_COLLECTION",
+      "title": "Safety First",
+      "subtitle": "Baby-proofing essentials",
+      "themeTag": "safety",
+      "items": [
+        {
+          "id": "prod-1201",
+          "name": "Corner Guards (8 pack)",
+          "price": 199,
+          "image": "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1201", "name": "Corner Guards", "price": 199 } }
+        },
+        {
+          "id": "prod-1202",
+          "name": "Cabinet Locks (6 pack)",
+          "price": 249,
+          "image": "https://images.unsplash.com/photo-1586105449897-20b5efeb3233?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1202", "name": "Cabinet Locks", "price": 249 } }
+        },
+        {
+          "id": "prod-1203",
+          "name": "Socket Covers (12 pack)",
+          "price": 149,
+          "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1203", "name": "Socket Covers", "price": 149 } }
+        },
+        {
+          "id": "prod-1204",
+          "name": "Baby Gate",
+          "price": 1999,
+          "originalPrice": 2999,
+          "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=300&h=300&fit=crop",
+          "discount": "33% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1204", "name": "Baby Gate", "price": 1999 } }
+        },
+        {
+          "id": "prod-1205",
+          "name": "Stair Edge Bumpers",
+          "price": 349,
+          "image": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1205", "name": "Stair Edge Bumpers", "price": 349 } }
+        }
+      ]
+    },
+    {
+      "id": "grid-6",
+      "type": "PRODUCT_GRID_2X2",
+      "title": "Skin Care",
+      "products": [
+        {
+          "id": "prod-1301",
+          "name": "Baby Sunscreen Lotion",
+          "price": 349,
+          "originalPrice": 499,
+          "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=300&h=300&fit=crop",
+          "discount": "30% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1301", "name": "Baby Sunscreen Lotion", "price": 349 } }
+        },
+        {
+          "id": "prod-1302",
+          "name": "Calendula Cream",
+          "price": 279,
+          "originalPrice": 399,
+          "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=300&h=300&fit=crop",
+          "discount": "30% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1302", "name": "Calendula Cream", "price": 279 } }
+        },
+        {
+          "id": "prod-1303",
+          "name": "Gentle Face Wash",
+          "price": 199,
+          "image": "https://images.unsplash.com/photo-1600428877878-1a0fd85beda8?w=300&h=300&fit=crop",
+          "badge": "Derma Tested",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1303", "name": "Gentle Face Wash", "price": 199 } }
+        },
+        {
+          "id": "prod-1304",
+          "name": "Lip Balm for Kids",
+          "price": 99,
+          "image": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=300&h=300&fit=crop",
+          "badge": "Natural",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1304", "name": "Lip Balm for Kids", "price": 99 } }
+        }
+      ]
+    },
+    {
+      "id": "hero-7",
+      "type": "BANNER_HERO",
+      "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=800&h=400&fit=crop",
+      "title": "Join Kiddo Club",
+      "subtitle": "Earn 2x points on every order",
+      "aspectRatio": 2.0,
+      "action": { "type": "DEEP_LINK", "payload": { "url": "/kiddo-club" } }
+    },
+    {
+      "id": "unknown-2",
+      "type": "FEATURE_FLAG_BLOCK_V3",
+      "data": { "flagId": "ab-test-007" }
+    },
+    {
+      "id": "collection-8",
+      "type": "DYNAMIC_COLLECTION",
+      "title": "New Mom Must-Haves",
+      "subtitle": "Care for you too",
+      "themeTag": "mom",
+      "items": [
+        {
+          "id": "prod-1401",
+          "name": "Nursing Pillow",
+          "price": 999,
+          "originalPrice": 1499,
+          "image": "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?w=300&h=300&fit=crop",
+          "discount": "33% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1401", "name": "Nursing Pillow", "price": 999 } }
+        },
+        {
+          "id": "prod-1402",
+          "name": "Stretch Mark Oil",
+          "price": 449,
+          "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1402", "name": "Stretch Mark Oil", "price": 449 } }
+        },
+        {
+          "id": "prod-1403",
+          "name": "Breast Pump Electric",
+          "price": 2499,
+          "originalPrice": 3999,
+          "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=300&h=300&fit=crop",
+          "discount": "38% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1403", "name": "Breast Pump Electric", "price": 2499 } }
+        },
+        {
+          "id": "prod-1404",
+          "name": "Postpartum Belt",
+          "price": 699,
+          "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1404", "name": "Postpartum Belt", "price": 699 } }
+        },
+        {
+          "id": "prod-1405",
+          "name": "Nipple Cream Organic",
+          "price": 349,
+          "image": "https://images.unsplash.com/photo-1600428877878-1a0fd85beda8?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1405", "name": "Nipple Cream Organic", "price": 349 } }
+        }
+      ]
+    },
+    {
+      "id": "grid-7",
+      "type": "PRODUCT_GRID_2X2",
+      "title": "Winter Warmers",
+      "products": [
+        {
+          "id": "prod-1501",
+          "name": "Fleece Onesie",
+          "price": 699,
+          "originalPrice": 999,
+          "image": "https://images.unsplash.com/photo-1522771930-78848d9293e8?w=300&h=300&fit=crop",
+          "discount": "30% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1501", "name": "Fleece Onesie", "price": 699 } }
+        },
+        {
+          "id": "prod-1502",
+          "name": "Knit Booties",
+          "price": 249,
+          "image": "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=300&h=300&fit=crop",
+          "badge": "Handmade",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1502", "name": "Knit Booties", "price": 249 } }
+        },
+        {
+          "id": "prod-1503",
+          "name": "Baby Beanie Cap",
+          "price": 199,
+          "image": "https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?w=300&h=300&fit=crop",
+          "badge": "Warm & Cozy",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1503", "name": "Baby Beanie Cap", "price": 199 } }
+        },
+        {
+          "id": "prod-1504",
+          "name": "Thermal Blanket",
+          "price": 899,
+          "originalPrice": 1299,
+          "image": "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=300&h=300&fit=crop",
+          "discount": "31% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1504", "name": "Thermal Blanket", "price": 899 } }
+        }
+      ]
+    },
+    {
+      "id": "hero-8",
+      "type": "BANNER_HERO",
+      "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800&h=400&fit=crop",
+      "title": "Kiddo Express",
+      "subtitle": "10-minute delivery in select areas",
+      "aspectRatio": 1.8,
+      "action": { "type": "DEEP_LINK", "payload": { "url": "/express" } }
+    },
+    {
+      "id": "collection-9",
+      "type": "DYNAMIC_COLLECTION",
+      "title": "Nursery Decor",
+      "subtitle": "Beautiful spaces for your baby",
+      "themeTag": "nursery",
+      "items": [
+        {
+          "id": "prod-1601",
+          "name": "Wall Stickers - Safari",
+          "price": 299,
+          "image": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1601", "name": "Wall Stickers - Safari", "price": 299 } }
+        },
+        {
+          "id": "prod-1602",
+          "name": "LED Cloud Lamp",
+          "price": 499,
+          "originalPrice": 799,
+          "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=300&h=300&fit=crop",
+          "discount": "38% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1602", "name": "LED Cloud Lamp", "price": 499 } }
+        },
+        {
+          "id": "prod-1603",
+          "name": "Name Banner Custom",
+          "price": 349,
+          "image": "https://images.unsplash.com/photo-1607453998774-d533f65dac99?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1603", "name": "Name Banner Custom", "price": 349 } }
+        },
+        {
+          "id": "prod-1604",
+          "name": "Crib Mobile Musical",
+          "price": 699,
+          "originalPrice": 999,
+          "image": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=300&h=300&fit=crop",
+          "discount": "30% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1604", "name": "Crib Mobile Musical", "price": 699 } }
+        },
+        {
+          "id": "prod-1605",
+          "name": "Plush Elephant Decor",
+          "price": 399,
+          "image": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1605", "name": "Plush Elephant Decor", "price": 399 } }
+        }
+      ]
+    },
+    {
+      "id": "grid-8",
+      "type": "PRODUCT_GRID_2X2",
+      "title": "Health & Hygiene",
+      "products": [
+        {
+          "id": "prod-1701",
+          "name": "Baby Thermometer",
+          "price": 449,
+          "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?w=300&h=300&fit=crop",
+          "badge": "Contactless",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1701", "name": "Baby Thermometer", "price": 449 } }
+        },
+        {
+          "id": "prod-1702",
+          "name": "Nasal Aspirator",
+          "price": 299,
+          "image": "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?w=300&h=300&fit=crop",
+          "badge": "Doctor Pick",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1702", "name": "Nasal Aspirator", "price": 299 } }
+        },
+        {
+          "id": "prod-1703",
+          "name": "Sanitizer Spray Baby",
+          "price": 149,
+          "image": "https://images.unsplash.com/photo-1600428877878-1a0fd85beda8?w=300&h=300&fit=crop",
+          "discount": "25% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1703", "name": "Sanitizer Spray Baby", "price": 149 } }
+        },
+        {
+          "id": "prod-1704",
+          "name": "Grooming Kit 10-in-1",
+          "price": 599,
+          "originalPrice": 899,
+          "image": "https://images.unsplash.com/photo-1586105449897-20b5efeb3233?w=300&h=300&fit=crop",
+          "discount": "33% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1704", "name": "Grooming Kit 10-in-1", "price": 599 } }
+        }
+      ]
+    },
+    {
+      "id": "hero-9",
+      "type": "BANNER_HERO",
+      "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=800&h=400&fit=crop",
+      "title": "Refer & Earn ₹200",
+      "subtitle": "Share the love, earn rewards",
+      "aspectRatio": 1.6,
+      "action": { "type": "DEEP_LINK", "payload": { "url": "/referral" } }
+    },
+    {
+      "id": "collection-10",
+      "type": "DYNAMIC_COLLECTION",
+      "title": "Party Supplies",
+      "subtitle": "Make every birthday special",
+      "themeTag": "party",
+      "items": [
+        {
+          "id": "prod-1801",
+          "name": "Birthday Banner",
+          "price": 199,
+          "image": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1801", "name": "Birthday Banner", "price": 199 } }
+        },
+        {
+          "id": "prod-1802",
+          "name": "Party Plates (20 pack)",
+          "price": 149,
+          "image": "https://images.unsplash.com/photo-1513151233558-d860c5398176?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1802", "name": "Party Plates", "price": 149 } }
+        },
+        {
+          "id": "prod-1803",
+          "name": "Cake Toppers Set",
+          "price": 99,
+          "image": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1803", "name": "Cake Toppers Set", "price": 99 } }
+        },
+        {
+          "id": "prod-1804",
+          "name": "Return Gift Bags (10)",
+          "price": 249,
+          "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1804", "name": "Return Gift Bags", "price": 249 } }
+        },
+        {
+          "id": "prod-1805",
+          "name": "Helium Balloons (12)",
+          "price": 349,
+          "image": "https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1805", "name": "Helium Balloons", "price": 349 } }
+        },
+        {
+          "id": "prod-1806",
+          "name": "Party Hats (10 pack)",
+          "price": 129,
+          "image": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1806", "name": "Party Hats", "price": 129 } }
+        }
+      ]
+    },
+    {
+      "id": "grid-9",
+      "type": "PRODUCT_GRID_2X2",
+      "title": "Books & Learning",
+      "products": [
+        {
+          "id": "prod-1901",
+          "name": "Board Books Set (5)",
+          "price": 399,
+          "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=300&h=300&fit=crop",
+          "badge": "Age 0-3",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1901", "name": "Board Books Set", "price": 399 } }
+        },
+        {
+          "id": "prod-1902",
+          "name": "ABC Flash Cards",
+          "price": 199,
+          "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=300&h=300&fit=crop",
+          "badge": "Educational",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1902", "name": "ABC Flash Cards", "price": 199 } }
+        },
+        {
+          "id": "prod-1903",
+          "name": "Coloring Book Jumbo",
+          "price": 149,
+          "image": "https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=300&h=300&fit=crop",
+          "discount": "25% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1903", "name": "Coloring Book Jumbo", "price": 149 } }
+        },
+        {
+          "id": "prod-1904",
+          "name": "Magnetic Drawing Board",
+          "price": 499,
+          "originalPrice": 799,
+          "image": "https://images.unsplash.com/photo-1492725764893-90b379c2b6e7?w=300&h=300&fit=crop",
+          "discount": "38% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "prod-1904", "name": "Magnetic Drawing Board", "price": 499 } }
+        }
+      ]
+    },
+    {
+      "id": "hero-10",
+      "type": "BANNER_HERO",
+      "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=800&h=400&fit=crop",
+      "title": "Download the Kiddo App",
+      "subtitle": "Exclusive app-only deals every day",
+      "aspectRatio": 2.0,
+      "action": { "type": "DEEP_LINK", "payload": { "url": "/download-app" } }
+    }
+  ]
+}

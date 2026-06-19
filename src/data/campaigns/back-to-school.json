@@ -1,0 +1,118 @@
+{
+  "id": "back-to-school",
+  "name": "Back to School Mega-Sale",
+  "theme": {
+    "primary": "#1565C0",
+    "secondary": "#FDD835",
+    "background": "#FFF9C4",
+    "surface": "#FFFDE7",
+    "text": "#1A237E",
+    "textSecondary": "#3949AB",
+    "accent": "#FF6F00",
+    "border": "#BBDEFB"
+  },
+  "overlay": {
+    "type": "FULL_SCREEN_OVERLAY",
+    "animation_url": "back-to-school",
+    "loop": true
+  },
+  "blocks": [
+    {
+      "id": "bts-hero",
+      "type": "BANNER_HERO",
+      "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&h=400&fit=crop",
+      "title": "Back to School Mega-Sale!",
+      "subtitle": "Up to 70% off on school essentials",
+      "aspectRatio": 1.8,
+      "action": { "type": "DEEP_LINK", "payload": { "url": "/sale/back-to-school" } }
+    },
+    {
+      "id": "bts-collection-1",
+      "type": "DYNAMIC_COLLECTION",
+      "title": "Lunchboxes & Bags",
+      "subtitle": "Ready for the new term",
+      "themeTag": "school",
+      "items": [
+        {
+          "id": "bts-001",
+          "name": "Insulated Lunchbox - Dino",
+          "price": 599,
+          "originalPrice": 999,
+          "image": "https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?w=300&h=300&fit=crop",
+          "discount": "40% OFF",
+          "badge": "Trending",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "bts-001", "name": "Insulated Lunchbox - Dino", "price": 599 } }
+        },
+        {
+          "id": "bts-002",
+          "name": "School Backpack - Space",
+          "price": 899,
+          "originalPrice": 1499,
+          "image": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=300&h=300&fit=crop",
+          "discount": "40% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "bts-002", "name": "School Backpack - Space", "price": 899 } }
+        },
+        {
+          "id": "bts-003",
+          "name": "Stainless Water Bottle",
+          "price": 349,
+          "image": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "bts-003", "name": "Stainless Water Bottle", "price": 349 } }
+        },
+        {
+          "id": "bts-004",
+          "name": "Tiffin Box Set (3 tier)",
+          "price": 449,
+          "originalPrice": 699,
+          "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?w=300&h=300&fit=crop",
+          "discount": "36% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "bts-004", "name": "Tiffin Box Set", "price": 449 } }
+        },
+        {
+          "id": "bts-005",
+          "name": "Pencil Case - Unicorn",
+          "price": 199,
+          "image": "https://images.unsplash.com/photo-1522771930-78848d9293e8?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "bts-005", "name": "Pencil Case - Unicorn", "price": 199 } }
+        }
+      ]
+    },
+    {
+      "id": "bts-grid-1",
+      "type": "PRODUCT_GRID_2X2",
+      "title": "Stationery Essentials",
+      "products": [
+        {
+          "id": "bts-010",
+          "name": "Crayons 64 Pack",
+          "price": 299,
+          "image": "https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "bts-010", "name": "Crayons 64 Pack", "price": 299 } }
+        },
+        {
+          "id": "bts-011",
+          "name": "Notebook Set (5 pack)",
+          "price": 149,
+          "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "bts-011", "name": "Notebook Set", "price": 149 } }
+        },
+        {
+          "id": "bts-012",
+          "name": "Art Kit Complete",
+          "price": 799,
+          "originalPrice": 1299,
+          "image": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=300&h=300&fit=crop",
+          "discount": "38% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "bts-012", "name": "Art Kit Complete", "price": 799 } }
+        },
+        {
+          "id": "bts-013",
+          "name": "Erasers Fun Pack",
+          "price": 49,
+          "image": "https://images.unsplash.com/photo-1522771930-78848d9293e8?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "bts-013", "name": "Erasers Fun Pack", "price": 49 } }
+        }
+      ]
+    }
+  ]
+}

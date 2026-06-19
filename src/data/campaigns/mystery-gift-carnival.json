@@ -1,0 +1,110 @@
+{
+  "id": "mystery-gift-carnival",
+  "name": "Mystery Gift Carnival",
+  "theme": {
+    "primary": "#C62828",
+    "secondary": "#FF6F00",
+    "background": "#FFF3E0",
+    "surface": "#FBE9E7",
+    "text": "#BF360C",
+    "textSecondary": "#D84315",
+    "accent": "#FFD600",
+    "border": "#FFCCBC"
+  },
+  "overlay": {
+    "type": "FULL_SCREEN_OVERLAY",
+    "animation_url": "mystery-carnival",
+    "loop": false
+  },
+  "blocks": [
+    {
+      "id": "mc-hero",
+      "type": "BANNER_HERO",
+      "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=800&h=400&fit=crop",
+      "title": "Mystery Gift Carnival!",
+      "subtitle": "Every order wins a surprise gift",
+      "aspectRatio": 1.8,
+      "action": { "type": "DEEP_LINK", "payload": { "url": "/carnival/mystery-gift" } }
+    },
+    {
+      "id": "mc-collection-1",
+      "type": "DYNAMIC_COLLECTION",
+      "title": "Mystery Boxes",
+      "subtitle": "Tap to reveal your surprise!",
+      "themeTag": "mystery",
+      "items": [
+        {
+          "id": "mc-001",
+          "name": "Mystery Toy Box - Age 1-2",
+          "price": 999,
+          "image": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=300&h=300&fit=crop",
+          "badge": "Mystery!",
+          "action": { "type": "APPLY_MYSTERY_GIFT_COUPON", "payload": { "couponCode": "MYSTERY2024", "productId": "mc-001" } }
+        },
+        {
+          "id": "mc-002",
+          "name": "Mystery Toy Box - Age 3-5",
+          "price": 1299,
+          "image": "https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?w=300&h=300&fit=crop",
+          "badge": "Mystery!",
+          "action": { "type": "APPLY_MYSTERY_GIFT_COUPON", "payload": { "couponCode": "MYSTERY2024", "productId": "mc-002" } }
+        },
+        {
+          "id": "mc-003",
+          "name": "Mystery Clothing Bundle",
+          "price": 1499,
+          "originalPrice": 2999,
+          "image": "https://images.unsplash.com/photo-1522771930-78848d9293e8?w=300&h=300&fit=crop",
+          "discount": "50% OFF",
+          "badge": "Mystery!",
+          "action": { "type": "APPLY_MYSTERY_GIFT_COUPON", "payload": { "couponCode": "MYSTCLOTH", "productId": "mc-003" } }
+        },
+        {
+          "id": "mc-004",
+          "name": "Mystery Snack Pack",
+          "price": 499,
+          "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?w=300&h=300&fit=crop",
+          "badge": "Mystery!",
+          "action": { "type": "APPLY_MYSTERY_GIFT_COUPON", "payload": { "couponCode": "MYSTSNACK", "productId": "mc-004" } }
+        }
+      ]
+    },
+    {
+      "id": "mc-grid-1",
+      "type": "PRODUCT_GRID_2X2",
+      "title": "Carnival Specials",
+      "products": [
+        {
+          "id": "mc-010",
+          "name": "Party Hat Set (10 pack)",
+          "price": 199,
+          "image": "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "mc-010", "name": "Party Hat Set", "price": 199 } }
+        },
+        {
+          "id": "mc-011",
+          "name": "Balloon Kit (50 pack)",
+          "price": 149,
+          "image": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "mc-011", "name": "Balloon Kit", "price": 149 } }
+        },
+        {
+          "id": "mc-012",
+          "name": "Face Paint Set",
+          "price": 349,
+          "originalPrice": 499,
+          "image": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=300&h=300&fit=crop",
+          "discount": "30% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "mc-012", "name": "Face Paint Set", "price": 349 } }
+        },
+        {
+          "id": "mc-013",
+          "name": "Confetti Poppers (6 pack)",
+          "price": 99,
+          "image": "https://images.unsplash.com/photo-1522771930-78848d9293e8?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "mc-013", "name": "Confetti Poppers", "price": 99 } }
+        }
+      ]
+    }
+  ]
+}

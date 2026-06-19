@@ -1,0 +1,119 @@
+{
+  "id": "summer-playhouse",
+  "name": "Summer Playhouse Festival",
+  "theme": {
+    "primary": "#0277BD",
+    "secondary": "#00BCD4",
+    "background": "#E0F7FA",
+    "surface": "#E0F2F1",
+    "text": "#01579B",
+    "textSecondary": "#0288D1",
+    "accent": "#FF8F00",
+    "border": "#B2EBF2"
+  },
+  "overlay": {
+    "type": "FULL_SCREEN_OVERLAY",
+    "animation_url": "summer-playhouse",
+    "loop": true
+  },
+  "blocks": [
+    {
+      "id": "sp-hero",
+      "type": "BANNER_HERO",
+      "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800&h=400&fit=crop",
+      "title": "Summer Playhouse Festival",
+      "subtitle": "Splash into savings!",
+      "aspectRatio": 1.8,
+      "action": { "type": "DEEP_LINK", "payload": { "url": "/festival/summer-playhouse" } }
+    },
+    {
+      "id": "sp-collection-1",
+      "type": "DYNAMIC_COLLECTION",
+      "title": "Petting Zoo Tickets",
+      "subtitle": "Book exclusive experiences",
+      "themeTag": "events",
+      "items": [
+        {
+          "id": "sp-001",
+          "name": "Petting Zoo - Weekend Pass",
+          "price": 499,
+          "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=300&h=300&fit=crop",
+          "badge": "Limited Slots",
+          "action": { "type": "DEEP_LINK", "payload": { "url": "/events/petting-zoo/weekend" } }
+        },
+        {
+          "id": "sp-002",
+          "name": "Petting Zoo - Family Pack",
+          "price": 1299,
+          "originalPrice": 1996,
+          "image": "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=300&h=300&fit=crop",
+          "discount": "35% OFF",
+          "action": { "type": "DEEP_LINK", "payload": { "url": "/events/petting-zoo/family" } }
+        },
+        {
+          "id": "sp-003",
+          "name": "Aqua Park Day Pass",
+          "price": 799,
+          "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=300&h=300&fit=crop",
+          "action": { "type": "DEEP_LINK", "payload": { "url": "/events/aqua-park" } }
+        },
+        {
+          "id": "sp-004",
+          "name": "Art & Craft Workshop",
+          "price": 349,
+          "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=300&h=300&fit=crop",
+          "badge": "New",
+          "action": { "type": "DEEP_LINK", "payload": { "url": "/events/art-workshop" } }
+        }
+      ]
+    },
+    {
+      "id": "sp-collection-2",
+      "type": "DYNAMIC_COLLECTION",
+      "title": "Pool Party Essentials",
+      "subtitle": "Make a splash!",
+      "themeTag": "pool",
+      "items": [
+        {
+          "id": "sp-010",
+          "name": "Inflatable Pool - Mini",
+          "price": 999,
+          "originalPrice": 1499,
+          "image": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=300&h=300&fit=crop",
+          "discount": "33% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "sp-010", "name": "Inflatable Pool - Mini", "price": 999 } }
+        },
+        {
+          "id": "sp-011",
+          "name": "Swim Float Ring",
+          "price": 299,
+          "image": "https://images.unsplash.com/photo-1590004953392-5aba2e72269a?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "sp-011", "name": "Swim Float Ring", "price": 299 } }
+        },
+        {
+          "id": "sp-012",
+          "name": "Water Gun Set",
+          "price": 249,
+          "image": "https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "sp-012", "name": "Water Gun Set", "price": 249 } }
+        },
+        {
+          "id": "sp-013",
+          "name": "Beach Ball (3 pack)",
+          "price": 149,
+          "image": "https://images.unsplash.com/photo-1522771930-78848d9293e8?w=300&h=300&fit=crop",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "sp-013", "name": "Beach Ball (3 pack)", "price": 149 } }
+        },
+        {
+          "id": "sp-014",
+          "name": "Rashguard Swim Suit",
+          "price": 599,
+          "originalPrice": 899,
+          "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?w=300&h=300&fit=crop",
+          "discount": "33% OFF",
+          "action": { "type": "ADD_TO_CART", "payload": { "id": "sp-014", "name": "Rashguard Swim Suit", "price": 599 } }
+        }
+      ]
+    }
+  ]
+}

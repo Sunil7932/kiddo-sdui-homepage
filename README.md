@@ -1,5 +1,7 @@
 # Kiddo — Server-Driven UI Homepage
 
+**Live demo:** https://sunil7932.github.io/kiddo-sdui-homepage/
+
 This is my take on the Kiddo homepage: a React Native app where the **entire homepage is
 described by JSON**, not hardcoded in the app. The screen you see — banners, product grids,
 horizontal carousels, festival themes — is built at runtime from a payload the "server" sends.
